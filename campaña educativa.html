@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ODS 4 Educación de Calidad</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+
+:root{
+--azul:#1E88E5;
+--verde:#43A047;
+--gris:#f4f4f4;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Arial;
+margin:0;
+background:var(--gris);
+}
+
+/* MENU */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:center;
+gap:15px;
+padding:15px;
+background:rgba(30,136,229,0.9);
+z-index:10;
+}
+
+nav a{
+background:var(--verde);
+color:white;
+padding:10px 18px;
+border-radius:6px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+background:#2e7d32;
+transform:scale(1.05);
+}
+
+/* HERO */
+.hero{
+height:100vh;
+background-image:linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)), 
+url("https://images.unsplash.com/photo-1509062522246-3755977927d7");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+
+text-align:center;
+color:white;
+
+padding-top:80px;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+max-width:700px;
+}
+
+/* SECCIONES */
+
+section{
+padding:80px;
+background:white;
+margin:30px;
+border-radius:10px;
+}
+
+h2{
+color:var(--azul);
+text-align:center;
+margin-bottom:30px;
+}
+
+/* GRID */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+/* CARDS */
+
+.card{
+background:#f4f4f4;
+padding:25px;
+border-radius:10px;
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+.card img{
+width:100%;
+border-radius:8px;
+}
+
+/* ICONOS */
+
+.card i{
+color:var(--azul);
+margin-bottom:10px;
+}
+
+/* ESTADISTICAS */
+
+.stats{
+display:flex;
+justify-content:space-around;
+flex-wrap:wrap;
+text-align:center;
+}
+
+.stat{
+padding:20px;
+}
+
+.stat i{
+font-size:40px;
+color:var(--verde);
+}
+
+.stat h3{
+font-size:40px;
+color:var(--verde);
+}
+
+/* FOOTER */
+
+footer{
+background:var(--azul);
+color:white;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- MENU -->
+
+<nav>
+
+<a href="#ods">ODS 4</a>
+<a href="#importancia">Importancia</a>
+<a href="#retos">Retos</a>
+<a href="#tecnologia">Tecnología</a>
+<a href="#galeria">Galería</a>
+<a href="#datos">Datos</a>
+<a href="#redes">Redes</a>
+
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<h1>Educación de Calidad</h1>
+
+<p>
+Garantizar educación inclusiva y equitativa para todos es clave para el desarrollo de la sociedad.
+</p>
+
+</div>
+
+<!-- ODS -->
+
+<section id="ods" data-aos="fade-up">
+
+<h2>¿Qué es la ODS 4?</h2>
+
+<p>
+La ODS 4 forma parte de los Objetivos de Desarrollo Sostenible establecidos por la ONU.
+Su objetivo es garantizar una educación inclusiva, equitativa y de calidad para todas las personas.
+</p>
+
+</section>
+
+<!-- IMPORTANCIA -->
+
+<section id="importancia" data-aos="fade-up">
+
+<h2>Importancia de la educación</h2>
+
+<div class="grid">
+
+<div class="card">
+<i class="fa-solid fa-brain fa-2x"></i>
+<h3>Desarrollo personal</h3>
+<p>La educación desarrolla habilidades y pensamiento crítico.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-briefcase fa-2x"></i>
+<h3>Empleo</h3>
+<p>Las personas con educación tienen mejores oportunidades laborales.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-globe fa-2x"></i>
+<h3>Sociedad</h3>
+<p>La educación mejora el desarrollo social y económico.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- RETOS -->
+
+<section id="retos" data-aos="fade-up">
+
+<h2>Retos actuales</h2>
+
+<ul>
+
+<li>Falta de acceso a internet.</li>
+<li>Escuelas con pocos recursos.</li>
+<li>Desigualdad educativa.</li>
+<li>Limitado acceso a tecnología.</li>
+<li>Falta de capacitación digital.</li>
+
+</ul>
+
+</section>
+
+<!-- TECNOLOGIA -->
+
+<section id="tecnologia" data-aos="fade-up">
+
+<h2>Tecnología en la educación</h2>
+
+<div class="grid">
+
+<div class="card">
+<i class="fa-solid fa-laptop fa-2x"></i>
+<h3>Plataformas educativas</h3>
+<p>Permiten aprender desde cualquier lugar.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-video fa-2x"></i>
+<h3>Clases virtuales</h3>
+<p>Facilitan el aprendizaje a distancia.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-book fa-2x"></i>
+<h3>Bibliotecas digitales</h3>
+<p>Acceso a miles de recursos educativos.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- GALERIA -->
+
+<section id="galeria" data-aos="fade-up">
+
+<h2>Galería educativa</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b">
+<p>Estudiantes aprendiendo</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644">
+<p>Educación moderna</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+<p>Uso de tecnología en educación</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- DATOS -->
+
+<section id="datos" data-aos="fade-up">
+
+<h2>Datos sobre educación</h2>
+
+<div class="stats">
+
+<div class="stat">
+<i class="fa-solid fa-graduation-cap"></i>
+<h3 class="counter" data-target="260">0</h3>
+<p>Millones de niños sin educación</p>
+</div>
+
+<div class="stat">
+<i class="fa-solid fa-book"></i>
+<h3 class="counter" data-target="773">0</h3>
+<p>Millones de adultos analfabetos</p>
+</div>
+
+<div class="stat">
+<i class="fa-solid fa-school"></i>
+<h3 class="counter" data-target="90">0</h3>
+<p>% de empleos requieren educación</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- REDES -->
+
+<section id="redes">
+
+<h2>Nuestra campaña en redes</h2>
+
+<div class="grid">
+
+<div class="card">
+<a href="https://www.instagram.com/impulso_edu_ods4_gt" target="_blank">
+<i class="fa-brands fa-instagram fa-3x"></i>
+<h3>Instagram</h3>
+<p>@impulso_edu_ods4_gt</p>
+</a>
+</div>
+
+<div class="card">
+<a href="https://www.facebook.com/people/impulsoeduods4gt/61582266361540/?rdid=lT7GI0Ayi9TchJe2&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1CDdnNB7Go%2F target="_blank">
+<i class="fa-brands fa-facebook fa-3x"></i>
+<h3>Facebook</h3>
+<p>@Impulsoeduods4gt</p>
+</a>
+</div>
+
+<div class="card">
+<a href="https://chat.whatsapp.com/H4U1UxbpZK4D3tDAqzmt1K" target="_blank">
+<i class="fa-brands fa-whatsapp fa-3x"></i>
+<h3>WhatsApp</h3>
+<p>@impulso_edu_ods4_gt</p>
+</a>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Proyecto educativo ODS 4</p>
+<p>Impulso Edu ODS4 GT</p>
+<p>2026</p>
+
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+AOS.init();
+</script>
+
+<script>
+
+const counters=document.querySelectorAll(".counter");
+
+counters.forEach(counter=>{
+
+const update=()=>{
+
+const target=+counter.getAttribute("data-target");
+const current=+counter.innerText;
+
+const increment=target/100;
+
+if(current<target){
+
+counter.innerText=Math.ceil(current+increment);
+setTimeout(update,20);
+
+}else{
+
+counter.innerText=target;
+
+}
+
+};
+
+update();
+
+});
+
+</script>
+
+</body>
+</html>
